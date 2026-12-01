@@ -3509,3 +3509,13 @@ https://github.com/cloudflare/cloudflared/releases
 https://github.com/poweradminllc/PAExec
 https://www.deepinstinct.com/blog/nofilter-abusing-windows-filtering-platform-for-privilege-escalation
 https://ss64.com/mac/system_profiler.html
+https://www.trendmicro.com/en_ph/research/20/k/new-macos-backdoor-connected-to-oceanlotus-surfaces.html
+https://www.virustotal.com/gui/file/03b71eaceadea05bc0eea5cddecaa05f245126d6b16cfcd0f3ba0442ac58dab3/behavior
+https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-347a
+https://linux.die.net/man/8/useradd
+https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-144a
+https://blog.redteam.pl/2020/06/black-kingdom-ransomware.html
+https://redcanary.com/blog/gootloader/
+https://www.manageengine.com/products/desktop-central/os-imaging-deployment/media-is-write-protected.html
+https://cloud.google.com/logging/docs/audit/understanding-audit-logs
+https://paper.seebug.org/1495/
